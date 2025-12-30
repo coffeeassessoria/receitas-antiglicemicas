@@ -1,0 +1,13 @@
+{
+  "breakfast": [
+    {
+      "number": 1,
+      "title": "Pão de Frigideira Low Carb",
+      "servings": "1 unidade",
+      "time": "10 minutos",
+      "ingredients": ["1 ovo", "1 colher (sopa) de farinha de amêndoas", "1 colher (chá) de fermento químico", "1 pitada de sal"],
+      "instructions": ["Misture todos os ingredientes até formar uma massa homogênea.", "Despeje em frigideira antiaderente untada.", "Cozinhe em fogo baixo por 3 a 4 minutos de cada lado."],
+      "tip": "Excelente substituto do pão tradicional, sem elevar a glicose."
+    }
+  ]
+}
